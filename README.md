@@ -6,7 +6,7 @@ Git-based dashboard (Decap CMS) at `/admin`. Deployment and setup: [deploy/READM
 ## About me
 
 I'm the **Lead Software Engineer at Huza HR**, based in Kigali, Rwanda. I've been a software engineer
-since 2017, designing, building, and scaling API-driven systems, SaaS platforms, and cloud-native
+since 2016, designing, building, and scaling API-driven systems, SaaS platforms, and cloud-native
 applications.
 
 - **Now:** At Huza HR since November 2021, leading backend and system architecture for an

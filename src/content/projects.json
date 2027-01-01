@@ -4,15 +4,33 @@
     {
       "title": "Ivugurura Radio Platform",
       "description": "Built and hosted a multi-tenant internet radio platform: Go for audio streaming, Python/Django for APIs and station management, and React for the UI/dashboard. Designed the streaming service to support at least 1,000 concurrent listeners.",
-      "tech": ["Go", "Python", "Django", "GraphQL", "React", "TypeScript", "Nginx", "Linux"],
+      "tech": [
+        "Go",
+        "Python",
+        "Django",
+        "GraphQL",
+        "React",
+        "TypeScript",
+        "Nginx",
+        "Linux"
+      ],
       "sourceUrl": "https://github.com/ivugurura/radio-studio",
+      "liveUrl": "https://radio.reformationvoice.org",
       "images": []
     },
     {
       "title": "Ijwi ry'ivugurura n'ubugorozi",
       "description": "The web app and API for \"Reformation Voice.\"",
-      "tech": ["React", "TypeScript", "Redux Toolkit", "Node.js", "Express", "PostgreSQL"],
+      "tech": [
+        "React",
+        "TypeScript",
+        "Redux Toolkit",
+        "Node.js",
+        "Express",
+        "PostgreSQL"
+      ],
       "sourceUrl": "https://github.com/ivugurura/ivugurura-ui",
+      "liveUrl": "https://reformationvoice.org",
       "images": []
     },
     {
@@ -20,6 +38,7 @@
       "description": "A household money tracker for transactions, budgets, assets, and recurring charges, with currency conversion and budget alerts.",
       "tech": ["Python", "Django", "GraphQL", "PostgreSQL", "React", "Nginx"],
       "sourceUrl": "https://github.com/AJAkimana/py-store",
+      "liveUrl": "https://store.akimanaja.com",
       "images": []
     }
   ]

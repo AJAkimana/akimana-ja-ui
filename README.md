@@ -5,15 +5,15 @@ Git-based dashboard (Decap CMS) at `/admin`. Deployment and setup: [deploy/READM
 
 ## About me
 
-I'm a **Senior Backend / Full-Stack Engineer** based in Kigali, Rwanda, with about 10 years of
-experience designing, building, and scaling API-driven systems, SaaS platforms, and cloud-native
+I'm the **Lead Software Engineer at Huza HR**, based in Kigali, Rwanda. I've been a software engineer
+since 2017, designing, building, and scaling API-driven systems, SaaS platforms, and cloud-native
 applications.
 
-- **Now:** Lead Software Engineer at Huza HR, leading backend and system architecture for an
+- **Now:** At Huza HR since November 2021, leading backend and system architecture for an
   enterprise HR SaaS platform (payroll, employee management, reporting).
 - **Before:** GitStart (Sourcegraph, Supabase, Strapi), Benipal Technologies, Andela (team lead),
   and Data Systems Ltd.
-- **Core stack:** Python, TypeScript, Go, Node.js, Django, FastAPI, React, PostgreSQL, Redis, AWS,
+- **Core stack:** Python, TypeScript, Go, Dart, Node.js, Django, FastAPI, React, Flutter, PostgreSQL, Redis, AWS,
   Docker, Nginx.
 - **Strengths:** multi-tenant and distributed architectures, API design, cloud deployment, and
   performance optimization. I've built production systems serving 10,000+ users, including a

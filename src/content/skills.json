@@ -4,7 +4,7 @@
     {
       "name": "Languages",
       "icon": "code-alt",
-      "items": ["Python", "TypeScript", "JavaScript", "Go", "PHP"]
+      "items": ["Python", "TypeScript", "JavaScript", "Go", "Dart", "PHP"]
     },
     {
       "name": "Backend & APIs",
@@ -12,9 +12,9 @@
       "items": ["Node.js", "Express.js", "FastAPI", "Django", "REST APIs", "GraphQL"]
     },
     {
-      "name": "Frontend",
+      "name": "Frontend & Mobile",
       "icon": "desktop",
-      "items": ["React", "Redux"]
+      "items": ["React", "Redux", "Flutter"]
     },
     {
       "name": "Cloud & DevOps",

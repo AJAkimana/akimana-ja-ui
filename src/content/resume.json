@@ -4,7 +4,7 @@
       "role": "Lead Software Engineer",
       "organization": "Huza HR",
       "location": "Kigali, Rwanda",
-      "startDate": "2021-10-01",
+      "startDate": "2021-11-01",
       "endDate": "",
       "summary": "Backend & system architecture lead for enterprise HR SaaS platform.",
       "highlights": [
@@ -22,7 +22,7 @@
       "location": "Remote (USA), Part-time",
       "startDate": "2021-11-01",
       "endDate": "2024-12-01",
-      "summary": "Contributed to high-scale production systems across globally used platforms.",
+      "summary": "Contributed to Sourcegraph, Supabase, and Strapi through GitStart's internal forks, so this work doesn't appear in my public pull request history.",
       "highlights": [
         "Implemented backend scalability improvements for Sourcegraph's enterprise search infrastructure.",
         "Optimized Supabase real-time systems, improving performance for thousands of concurrent connections.",

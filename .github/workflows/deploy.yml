@@ -32,29 +32,49 @@ jobs:
           # Public Web3Forms key for the contact form (repository variable, not a secret).
           VITE_WEB3FORMS_ACCESS_KEY: ${{ vars.WEB3FORMS_ACCESS_KEY }}
 
+      # The server only accepts key based auth. The host key is pinned, so a spoofed server is rejected.
+      - name: Set up SSH
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USERNAME: ${{ secrets.SSH_USERNAME }}
+          SSH_KEY: ${{ secrets.SSH_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
+        run: |
+          # Fail early with a clear message instead of a cryptic ssh error
+          for name in SSH_HOST SSH_USERNAME SSH_KEY SSH_KNOWN_HOSTS; do
+            if [ -z "${!name}" ]; then
+              echo "::error::Repository secret $name is missing or empty"
+              exit 1
+            fi
+          done
+
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/id_deploy
+          chmod 600 ~/.ssh/id_deploy
+          printf '%s\n' "$SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          printf 'Host target\n  HostName %s\n  User %s\n  IdentityFile ~/.ssh/id_deploy\n  IdentitiesOnly yes\n  BatchMode yes\n  ConnectTimeout 30\n  StrictHostKeyChecking yes\n' \
+            "$SSH_HOST" "$SSH_USERNAME" > ~/.ssh/config
+
       - name: Upload the build to the VPS
-        uses: appleboy/scp-action@v1.0.0
-        with:
-          host: ${{ secrets.SSH_HOST }}
-          username: ${{ secrets.SSH_USERNAME }}
-          password: ${{ secrets.SSH_PASSWORD }}
-          source: build.tar.gz
-          target: ~/profile
+        run: |
+          ssh target 'mkdir -p ~/profile'
+          scp build.tar.gz target:profile/build.tar.gz
 
       # nginx serves ~/profile/dist; swap it in one move so visitors never see a half-copied site.
       - name: Swap in the new build
-        uses: appleboy/ssh-action@v1.2.5
-        with:
-          host: ${{ secrets.SSH_HOST }}
-          username: ${{ secrets.SSH_USERNAME }}
-          password: ${{ secrets.SSH_PASSWORD }}
-          script: |
-            set -e
-            cd ~/profile
-            rm -rf release dist.old
-            mkdir release
-            tar zxf build.tar.gz -C release
-            if [ -d dist ]; then mv dist dist.old; fi
-            mv release/dist dist
-            rm -rf release build.tar.gz
-            echo "Deployed $(date)"
+        run: |
+          ssh target bash -s <<'EOF'
+          set -euo pipefail
+          cd ~/profile
+          rm -rf release dist.old
+          mkdir release
+          tar zxf build.tar.gz -C release
+          if [ -d dist ]; then mv dist dist.old; fi
+          mv release/dist dist
+          rm -rf release build.tar.gz
+          echo "Deployed $(date)"
+          EOF
+
+      - name: Remove the SSH key
+        if: always()
+        run: rm -rf ~/.ssh

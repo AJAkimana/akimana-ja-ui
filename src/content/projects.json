@@ -16,7 +16,11 @@
       ],
       "sourceUrl": "https://github.com/ivugurura/radio-studio",
       "liveUrl": "https://radio.reformationvoice.org",
-      "images": []
+      "images": [
+        "/assets/img/projects/radio-player.svg",
+        "/assets/img/projects/radio-listener-chat.svg",
+        "/assets/img/projects/radio-dashboard.svg"
+      ]
     },
     {
       "title": "Ijwi ry'ivugurura n'ubugorozi",
@@ -31,7 +35,11 @@
       ],
       "sourceUrl": "https://github.com/ivugurura/ivugurura-ui",
       "liveUrl": "https://reformationvoice.org",
-      "images": []
+      "images": [
+        "/assets/img/projects/rrv-web-home.svg",
+        "/assets/img/projects/rrv-web-topics.svg",
+        "/assets/img/projects/rrv-web-listen.svg"
+      ]
     },
     {
       "title": "D2DTx Tracker",
@@ -39,7 +47,11 @@
       "tech": ["Python", "Django", "GraphQL", "PostgreSQL", "React", "Nginx"],
       "sourceUrl": "https://github.com/AJAkimana/py-store",
       "liveUrl": "https://store.akimanaja.com",
-      "images": []
+      "images": [
+        "/assets/img/projects/d2dtx-home.svg",
+        "/assets/img/projects/d2dtx-dashboard.svg",
+        "/assets/img/projects/d2dtx-exchange.svg"
+      ]
     }
   ]
 }
